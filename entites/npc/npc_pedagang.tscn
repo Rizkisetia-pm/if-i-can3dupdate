@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dwu3o6wgttbn0"]
+
+[ext_resource type="PackedScene" uid="uid://b4jbdcg30xtys" path="res://entites/npc/npc_dasar.tscn" id="1_c2ftq"]
+[ext_resource type="Script" uid="uid://3m8v755l71vt" path="res://entites/npc/npc_pedagang.gd" id="2_cdoa4"]
+
+[node name="NpcPedagang" unique_id=410987925 instance=ExtResource("1_c2ftq")]
+script = ExtResource("2_cdoa4")

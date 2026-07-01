@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://blt1hxmtl1jot"]
+
+[ext_resource type="Script" uid="uid://diyrkfy4x43r3" path="res://asset/world/object/potion.gd" id="1_msgby"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hoq4p"]
+albedo_color = Color(0, 0.45043758, 1, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hoq4p"]
+material = SubResource("StandardMaterial3D_hoq4p")
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_msgby"]
+
+[node name="Potion" type="Area3D" unique_id=1784510054]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+collision_mask = 2
+script = ExtResource("1_msgby")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1048068077]
+mesh = SubResource("CylinderMesh_hoq4p")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=800920818]
+shape = SubResource("CylinderShape3D_msgby")

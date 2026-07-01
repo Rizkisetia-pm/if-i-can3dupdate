@@ -1,0 +1,8 @@
+res://asset/world/texture/kayu1.tres
+res://UI/hudui.tscn
+res://UI/hudui.gd
+res://asset/world/kerajaan.scn
+res://UI/quest_manager.gd
+res://entites/npc/npc_kepala_desa.gd
+res://UI/game_manager.gd
+res://character_body_3d.gd

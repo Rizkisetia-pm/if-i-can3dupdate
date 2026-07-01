@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dmsxqnunxilbw"]
+
+[ext_resource type="Script" uid="uid://p4nvtxcpmumq" path="res://shop_ui.gd" id="1_fscwk"]
+
+[node name="ShopUI" type="CanvasLayer" unique_id=1650423150]
+script = ExtResource("1_fscwk")
+
+[node name="Panel" type="Panel" parent="." unique_id=1306785850]
+offset_left = 279.0
+offset_top = 143.0
+offset_right = 847.0
+offset_bottom = 510.0
+
+[node name="LabelGold" type="Label" parent="Panel" unique_id=2033122028]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 3.0
+offset_right = 54.0
+offset_bottom = 26.0
+
+[node name="Label" type="Label" parent="Panel" unique_id=2005587048]
+layout_mode = 0
+offset_left = 245.0
+offset_top = -2.0
+offset_right = 285.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "Toko"
+horizontal_alignment = 1
+vertical_alignment = 1
+uppercase = true
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=763156468]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 31.0
+offset_right = 534.0
+offset_bottom = 327.0
+columns = 5
+
+[node name="BtnPotion" type="Button" parent="Panel/GridContainer" unique_id=903134393]
+custom_minimum_size = Vector2(120, 50)
+layout_mode = 2
+text = "Potion
+ (50 Gold)"
+
+[node name="Button" type="Button" parent="Panel" unique_id=712549393]
+layout_mode = 0
+offset_left = 502.0
+offset_top = 334.0
+offset_right = 565.0
+offset_bottom = 367.0
+theme_override_colors/font_color = Color(0.99215686, 0, 0, 1)
+text = "Close"
+
+[connection signal="pressed" from="Panel/GridContainer/BtnPotion" to="." method="_on_btn_potion_pressed"]
+[connection signal="pressed" from="Panel/Button" to="." method="_on_button_pressed"]

@@ -1,0 +1,14 @@
+GridContainer
+Label
+VBoxContainer
+PanelContainer
+MarginContainer
+CanvasLayer
+Button
+TextureRect
+Panel
+CharacterBody3D
+Timer
+Node3D
+AudioStreamPlayer3D
+OccluderInstance3D

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b15bg4dj1cn6t"]
+
+[ext_resource type="Script" uid="uid://x4w2i6go32wg" path="res://Entities/Player/skill/dash/ghostEffect.gd" id="1_gfg2o"]
+
+[node name="GhostEffect" type="Sprite2D"]
+script = ExtResource("1_gfg2o")

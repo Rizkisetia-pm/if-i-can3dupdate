@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://b47aqnehj0pwk"]
+
+[ext_resource type="Script" uid="uid://dcfxt18ymedlg" path="res://UI/hud.gd" id="1_ne75i"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_levl0"]
+bg_color = Color(0.9098039, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ne75i"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1385703786]
+script = ExtResource("1_ne75i")
+
+[node name="HealtBar" type="ProgressBar" parent="." unique_id=919219649]
+offset_left = 13.0
+offset_top = 16.0
+offset_right = 227.0
+offset_bottom = 36.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_levl0")
+max_value = 5.0
+value = 5.0
+show_percentage = false
+
+[node name="GameOverPanel" type="ColorRect" parent="." unique_id=1726037083]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.49100003)
+
+[node name="Label" type="Label" parent="GameOverPanel" unique_id=4157058]
+layout_mode = 0
+offset_left = 419.0
+offset_top = 290.0
+offset_right = 653.0
+offset_bottom = 364.0
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 42
+theme_override_styles/focus = SubResource("StyleBoxFlat_ne75i")
+text = "Game Over"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="VictoryPanel" type="ColorRect" parent="." unique_id=1803477298]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.49100003)
+
+[node name="Label" type="Label" parent="VictoryPanel" unique_id=1555789767]
+layout_mode = 0
+offset_left = 214.0
+offset_top = 239.0
+offset_right = 838.0
+offset_bottom = 419.0
+theme_override_colors/font_color = Color(1, 0.7882353, 0, 1)
+theme_override_font_sizes/font_size = 42
+theme_override_styles/focus = SubResource("StyleBoxFlat_ne75i")
+text = "VICTORY! DEMON DEFEATED"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="PauseMenu" type="ColorRect" parent="." unique_id=1284363173]
+process_mode = 3
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.49100003)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PauseMenu" unique_id=1029169432]
+layout_mode = 0
+offset_left = 454.0
+offset_top = 263.0
+offset_right = 666.0
+offset_bottom = 391.0
+
+[node name="SaveButton" type="Button" parent="PauseMenu/VBoxContainer" unique_id=123453088]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "Save Game"
+
+[node name="LoadButton" type="Button" parent="PauseMenu/VBoxContainer" unique_id=299729468]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "Load Game"
+
+[node name="ExitButton" type="Button" parent="PauseMenu/VBoxContainer" unique_id=1354707075]
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "Exit Game"

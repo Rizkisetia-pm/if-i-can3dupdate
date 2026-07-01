@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://bstwjtb3k78o0"]
+
+[ext_resource type="Script" uid="uid://lxxlvarket2t" path="res://UI/hudui.gd" id="1_a4w6c"]
+
+[node name="HUDUI" type="CanvasLayer" unique_id=342478905]
+script = ExtResource("1_a4w6c")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1806933306]
+offset_left = -12.0
+offset_top = 170.0
+offset_right = 166.0
+offset_bottom = 400.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="QuestTracker" type="VBoxContainer" parent="MarginContainer" unique_id=1581577753]
+layout_mode = 2
+
+[node name="LabelJudulQuest" type="Label" parent="MarginContainer/QuestTracker" unique_id=858335287]
+layout_mode = 2
+text = "📌 MISI AKTIF"
+
+[node name="LabelDetailQuest" type="Label" parent="MarginContainer/QuestTracker" unique_id=99200570]
+layout_mode = 2
+text = "- Belum ada misi -"
+
+[node name="GoldContainer" type="MarginContainer" parent="." unique_id=1643964997]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -74.0
+offset_top = -6.0
+offset_bottom = 43.0
+grow_horizontal = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+
+[node name="LabelGoldHUD" type="Label" parent="GoldContainer" unique_id=1856221988]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+text = "Gold: 0"
+
+[node name="InventoryPanel" type="PanelContainer" parent="." unique_id=1954037040]
+custom_minimum_size = Vector2(400, 300)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InventoryPanel" unique_id=693122599]
+layout_mode = 2
+
+[node name="JudulInventory" type="Label" parent="InventoryPanel/VBoxContainer" unique_id=334381480]
+layout_mode = 2
+text = "🎒 INVENTORY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridTas" type="GridContainer" parent="InventoryPanel/VBoxContainer" unique_id=1925303713]
+layout_mode = 2
+columns = 4

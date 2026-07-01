@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3 uid="uid://x03mh5sc0y3e"]
+
+[ext_resource type="Script" uid="uid://cqv42ojkw57gv" path="res://Entities/Player/skill/FireTornado/FireTornado.gd" id="1_3whtd"]
+[ext_resource type="Texture2D" uid="uid://dwhv85wbt5bfe" path="res://IfICan/asset/utility/TILED_files/Flying_stone.png" id="1_spm2f"]
+[ext_resource type="Script" uid="uid://cvp5xk4dro5bf" path="res://Component/HitboxComponent.gd" id="2_3qep3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3qep3"]
+radius = 50.0
+height = 100.0
+
+[node name="FireTornado" type="Area2D"]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_3whtd")
+move_distance = 400.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-1, 1)
+scale = Vector2(3, 3)
+texture = ExtResource("1_spm2f")
+hframes = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(3, 3)
+shape = SubResource("CapsuleShape2D_3qep3")
+
+[node name="AttackArea" type="Area2D" parent="."]
+script = ExtResource("2_3qep3")
+damage = 30
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="AttackArea"]
+scale = Vector2(3, 3)
+shape = SubResource("CapsuleShape2D_3qep3")

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://3yot2hj1k45q"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_j6mqj"]
+load_path = "res://.godot/imported/WoodFloor070_1K-JPG_Color.jpg-18c2285251063fa67a99bb547150347c.s3tc.ctex"
+
+[resource]
+albedo_texture = SubResource("CompressedTexture2D_j6mqj")
+uv1_triplanar = true

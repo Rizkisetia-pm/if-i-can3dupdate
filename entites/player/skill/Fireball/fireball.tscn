@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://dkxureewh15hr"]
+
+[ext_resource type="Script" uid="uid://cvp5xk4dro5bf" path="res://Component/HitboxComponent.gd" id="1_ofple"]
+[ext_resource type="Script" uid="uid://ykut12f6f6jb" path="res://Entities/Player/skill/Fireball/Fireball.gd" id="1_qmott"]
+[ext_resource type="Texture2D" uid="uid://bvrm8isrol1u2" path="res://IfICan/asset/utility/2 Decoration/5.png" id="2_qmott"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qo5ab"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qmott"]
+
+[node name="Fireball" type="Area2D"]
+collision_layer = 0
+collision_mask = 4
+script = ExtResource("1_qmott")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(3, 3)
+texture = ExtResource("2_qmott")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_qo5ab")
+
+[node name="AttackArea" type="Area2D" parent="."]
+script = ExtResource("1_ofple")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea"]
+shape = SubResource("CircleShape2D_qmott")

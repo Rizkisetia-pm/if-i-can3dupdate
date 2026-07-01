@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://c8kqlnmmgifhp"]
+
+[ext_resource type="Script" uid="uid://25jbc10ssxgv" path="res://dummy.gd" id="1_4hxle"]
+[ext_resource type="PackedScene" uid="uid://blt1hxmtl1jot" path="res://asset/world/object/potion.tscn" id="2_to5cq"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_to5cq"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_kxwjn"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_4hxle"]
+radius = 10.0
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4hxle"]
+radius = 1.0345612
+height = 2.0691223
+
+[node name="Anemy" type="CharacterBody3D" unique_id=1518495118 groups=["enemy"]]
+script = ExtResource("1_4hxle")
+potion_scene = ExtResource("2_to5cq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=5597569]
+shape = SubResource("CapsuleShape3D_to5cq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1221156739]
+mesh = SubResource("CapsuleMesh_kxwjn")
+
+[node name="AggroArea" type="Area3D" parent="." unique_id=1353556028]
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AggroArea" unique_id=841173169]
+shape = SubResource("CylinderShape3D_4hxle")
+
+[node name="DamageArea" type="Area3D" parent="." unique_id=1102906840]
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DamageArea" unique_id=641548493]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.02999115, 0)
+shape = SubResource("CapsuleShape3D_4hxle")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=136948138]
+
+[connection signal="body_entered" from="AggroArea" to="." method="_on_aggro_area_body_entered"]
+[connection signal="body_exited" from="AggroArea" to="." method="_on_aggro_area_body_exited"]
+[connection signal="body_entered" from="DamageArea" to="." method="_on_damage_area_body_entered"]

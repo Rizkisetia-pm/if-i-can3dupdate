@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dn08psjy1chka"]
+
+[ext_resource type="Texture2D" uid="uid://dirx2mwje47v1" path="res://asset/world/texture/Grass001_1K-JPG_AmbientOcclusion.jpg" id="1_rapkw"]
+
+[resource]
+albedo_texture = ExtResource("1_rapkw")
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true
+uv1_world_triplanar = true

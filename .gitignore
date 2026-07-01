@@ -1,0 +1,7 @@
+# Mengabaikan semua file hasil build Godot (termasuk .pck)
+*.pck
+*.exe
+*.apk
+
+# Mengabaikan model 3D Corona yang terlalu besar
+asset/world/object/Corona.glb

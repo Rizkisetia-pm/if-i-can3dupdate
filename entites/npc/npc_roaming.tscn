@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://g1c7sbfu4k7v"]
+
+[ext_resource type="PackedScene" uid="uid://b4jbdcg30xtys" path="res://entites/npc/npc_dasar.tscn" id="1_i123a"]
+[ext_resource type="Script" uid="uid://b5tydrqq4n3om" path="res://entites/npc/npc_roaming.gd" id="2_a6k4t"]
+
+[node name="NpcRoaming" unique_id=410987925 instance=ExtResource("1_i123a")]
+script = ExtResource("2_a6k4t")
+kecepatan_jalan = 1.5
+
+[node name="InteractionArea" parent="." index="3" unique_id=687157816]
+collision_layer = 0
+
+[node name="TimerGerak" type="Timer" parent="." index="4" unique_id=2102120254]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="TimerGerak" to="." method="_on_timer_gerak_timeout"]

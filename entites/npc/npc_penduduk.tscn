@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b60ybh1e7r4f5"]
+
+[ext_resource type="PackedScene" uid="uid://b4jbdcg30xtys" path="res://entites/npc/npc_dasar.tscn" id="1_j7w7p"]
+[ext_resource type="Script" uid="uid://wk0wxe1e06og" path="res://npc_penduduk.gd" id="2_bg57q"]
+
+[node name="NpcPenduduk" unique_id=410987925 instance=ExtResource("1_j7w7p")]
+script = ExtResource("2_bg57q")
+dialog_santai = Array[String](["Halo ksatria!", "Kudengar cuaca di luar benteng sedang tidak bersahabat.", "Hati-hatilah dalam perjalananmu."])
+nama_npc = "Warga Desa"
+
+[node name="InteractionArea" parent="." index="3" unique_id=687157816]
+collision_layer = 0
+collision_mask = 64

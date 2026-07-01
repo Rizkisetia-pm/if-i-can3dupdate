@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c5p6jtuwrragi"]
+
+[ext_resource type="Texture2D" uid="uid://bwh0p66psmbhd" path="res://asset/world/texture/new_compressed_texture_2d.tres" id="1_jkysm"]
+
+[resource]
+albedo_texture = ExtResource("1_jkysm")
+uv1_scale = Vector3(0.05, 0.05, 0.05)
+uv1_triplanar = true

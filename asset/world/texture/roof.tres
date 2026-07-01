@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://da4k5sm7a5lxr"]
+
+[ext_resource type="Texture2D" uid="uid://bqgakge2vwjf6" path="res://asset/world/texture/Roof_Base_Color.png" id="1_qenpe"]
+
+[resource]
+albedo_texture = ExtResource("1_qenpe")
+uv1_scale = Vector3(0.1, 0.1, 0.1)
+uv1_triplanar = true

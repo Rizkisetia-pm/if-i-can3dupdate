@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b4jbdcg30xtys"]
+
+[ext_resource type="Script" uid="uid://c652rpvf75p2f" path="res://entites/npc/npc_dasar.gd" id="1_gptyh"]
+[ext_resource type="AudioStream" uid="uid://dm2lqrobe5p1n" path="res://asset/voice/ElevenLabs_2026-06-27T16_13_33_Helmut - Distinctive and Authentic_pvc_sp100_s100_sb51_se76_b_m2.mp3" id="1_r0cvl"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_gptyh"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_0fcwb"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_groeq"]
+radius = 3.5830078
+
+[node name="NpcDasar" type="CharacterBody3D" unique_id=410987925]
+script = ExtResource("1_gptyh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1124612081]
+shape = SubResource("CapsuleShape3D_gptyh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=436283149]
+mesh = SubResource("CapsuleMesh_0fcwb")
+
+[node name="SuaraVokal" type="AudioStreamPlayer3D" parent="." unique_id=1086867361]
+stream = ExtResource("1_r0cvl")
+
+[node name="InteractionArea" type="Area3D" parent="." unique_id=687157816]
+collision_mask = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionArea" unique_id=1653898619]
+shape = SubResource("CylinderShape3D_groeq")
+
+[connection signal="body_entered" from="InteractionArea" to="." method="_on_interaction_area_body_entered"]
+[connection signal="body_exited" from="InteractionArea" to="." method="_on_interaction_area_body_exited"]
